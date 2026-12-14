@@ -55,7 +55,7 @@
         android:layout_marginHorizontal="15dp"
         android:background="#F3F7F8FD"
         android:paddingHorizontal="10dp"
-        android:text="Eliya Cohen"
+        android:text="Kid name"
         android:textSize="32sp"
         android:textStyle="bold" />
 

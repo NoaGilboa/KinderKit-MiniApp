@@ -1,6 +1,3 @@
-Here is the document with all images resized to be smaller:
-
----
 
 ![kinderkitlogo](https://github.com/NetanelBCN/KinderKit/assets/134021385/22528331-0e23-453c-8808-99481bc3544f)
 
@@ -94,3 +91,7 @@ https://github.com/user-attachments/assets/549ec888-fac1-4214-9c9c-471fb7707898
 https://github.com/NetanelBCN/KinderKit/assets/134021385/4caf87a3-ccb4-45fd-b344-7bca5fd7609f
 
 [KinderKit.pptx](https://github.com/NetanelBCN/KinderKit/files/14986233/KinderKit.pptx)
+
+## Credits
+
+Built as a team project. The app is based on [KinderKit](https://github.com/NetanelBCN/KinderKit) by NetanelBCN, and this version connects it to the [FamilyCare360 server](https://github.com/NoaGilboa/FamilyCare360-server-side). The children, dates and immunization records in the demo data are made up.

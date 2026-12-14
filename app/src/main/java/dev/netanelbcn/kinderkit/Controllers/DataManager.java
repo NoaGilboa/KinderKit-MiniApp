@@ -377,13 +377,13 @@ public class DataManager {
     }
 
     public DataManager InitGeneralData() {
-        KidEvent e1 = new KidEvent().setEventTitle("Birthday").setEDate(9, 11, 2020);
+        KidEvent e1 = new KidEvent().setEventTitle("Birthday").setEDate(3, 5, 2020);
         KidEvent e12 = new KidEvent().setEventTitle("TAKE FROM TRIP").setEDate(13, 4, 2021);
 
-        KidEvent e2 = new KidEvent().setEventTitle("Birthday").setEDate(13, 11, 2021);
-        KidEvent e3 = new KidEvent().setEventTitle("Birthday").setEDate(28, 12, 2021);
-        KidEvent e4 = new KidEvent().setEventTitle("Birthday").setEDate(7, 1, 2021);
-        KidEvent e5 = new KidEvent().setEventTitle("Birthday").setEDate(15, 4, 2021);
+        KidEvent e2 = new KidEvent().setEventTitle("Birthday").setEDate(20, 2, 2023);
+        KidEvent e3 = new KidEvent().setEventTitle("Birthday").setEDate(11, 10, 2021);
+        KidEvent e4 = new KidEvent().setEventTitle("Birthday").setEDate(1, 3, 2021);
+        KidEvent e5 = new KidEvent().setEventTitle("Birthday").setEDate(25, 6, 2022);
 
         e1.initEId();
         e12.initEId();
@@ -393,9 +393,9 @@ public class DataManager {
         e5.initEId();
 
 
-        ImmunizationRecord i1 = new ImmunizationRecord().setVaccineName("HBV").setDoseNumber(1).setVaccinatorName("Sartori Ofira").setHMOName("Clalit").setvdate(12, 9, 2020).setCreatorName("Phizer");
-        ImmunizationRecord i1a = new ImmunizationRecord().setVaccineName("HBV").setDoseNumber(2).setVaccinatorName("Sartori Ofira").setHMOName("Clalit").setvdate(12, 9, 2021).setCreatorName("Phizer");
-        ImmunizationRecord i2 = new ImmunizationRecord().setVaccineName("IPV").setDoseNumber(1).setVaccinatorName("Anat Weiner").setHMOName("Macabi").setvdate(8, 12, 2020).setCreatorName("Phizer");
+        ImmunizationRecord i1 = new ImmunizationRecord().setVaccineName("HBV").setDoseNumber(1).setVaccinatorName("Dr. Example").setHMOName("Clalit").setvdate(12, 9, 2020).setCreatorName("Phizer");
+        ImmunizationRecord i1a = new ImmunizationRecord().setVaccineName("HBV").setDoseNumber(2).setVaccinatorName("Dr. Example").setHMOName("Clalit").setvdate(12, 9, 2021).setCreatorName("Phizer");
+        ImmunizationRecord i2 = new ImmunizationRecord().setVaccineName("IPV").setDoseNumber(1).setVaccinatorName("Dr. Sample").setHMOName("Macabi").setvdate(8, 12, 2020).setCreatorName("Phizer");
         ImmunizationRecord i3 = new ImmunizationRecord().setVaccineName("DTaP").setDoseNumber(1).setVaccinatorName("Dr. Cohen").setHMOName("Leumit").setvdate(6, 7, 2008).setCreatorName("Phizer");
         ImmunizationRecord i4 = new ImmunizationRecord().setVaccineName("covid19").setDoseNumber(1).setVaccinatorName("Dr. Cohen").setHMOName("Leumit").setvdate(19, 1, 2000).setCreatorName("Phizer");
 
@@ -406,30 +406,30 @@ public class DataManager {
         i4.initIrID();
 
 
-        Kid Eliya = new Kid().setBirthDate(9, 11, 2018).setfName("Eliya").setlName("Cohen").setProfilePhotoUri(
-                "https://firebasestorage.googleapis.com/v0/b/kinderkit-68d4c.appspot.com/o/eliya.jpg?alt=media&token=9625f48e-5a77-47da-84f1-6130fe6658d5");
-        Kid Ariel = new Kid().setBirthDate(13, 11, 2022).setfName("Ariel").setlName("Niazov").setProfilePhotoUri("https://firebasestorage.googleapis.com/v0/b/kinderkit-68d4c.appspot.com/o/Ariel.jpg?alt=media&token=3a1bc07a-b643-4a44-9769-b62b2eb7001b");
-        Kid Tamar = new Kid().setBirthDate(28, 12, 2020).setfName("tamar").setlName("Niazov").setProfilePhotoUri("https://firebasestorage.googleapis.com/v0/b/kinderkit-68d4c.appspot.com/o/Tamar.jpg?alt=media&token=4d636048-1601-44a0-9250-71a1a0df94ef");
-        Kid Daniel = new Kid().setBirthDate(7, 1, 2020).setfName("daniel").setlName("Niazov").setProfilePhotoUri("https://firebasestorage.googleapis.com/v0/b/kinderkit-68d4c.appspot.com/o/Daniel.jpg?alt=media&token=9715d152-ca07-4822-ad0d-8e1efcd759e1");
-        Kid Ilay = new Kid().setBirthDate(15, 4, 2021).setfName("Ilay").setlName("Cohen").setProfilePhotoUri("https://firebasestorage.googleapis.com/v0/b/kinderkit-68d4c.appspot.com/o/Ilay.jpg?alt=media&token=3f7ea009-c34d-4692-b015-9b08fc5468a3");
-        Eliya.getImmunizationRecords().add(i1);
-        Eliya.getImmunizationRecords().add(i1a);
-        Ilay.getImmunizationRecords().add(i2);
-        Ilay.getImmunizationRecords().add(i3);
-        Ilay.getImmunizationRecords().add(i4);
+        // Made-up sample data for the demo.
+        Kid kidA = new Kid().setBirthDate(3, 5, 2019).setfName("Maya").setlName("Sample").setProfilePhotoUri("");
+        Kid kidB = new Kid().setBirthDate(20, 2, 2022).setfName("Noam").setlName("Example").setProfilePhotoUri("");
+        Kid kidC = new Kid().setBirthDate(11, 10, 2020).setfName("Yael").setlName("Example").setProfilePhotoUri("");
+        Kid kidD = new Kid().setBirthDate(1, 3, 2020).setfName("Itai").setlName("Example").setProfilePhotoUri("");
+        Kid kidE = new Kid().setBirthDate(25, 6, 2021).setfName("Lia").setlName("Sample").setProfilePhotoUri("");
+        kidA.getImmunizationRecords().add(i1);
+        kidA.getImmunizationRecords().add(i1a);
+        kidE.getImmunizationRecords().add(i2);
+        kidE.getImmunizationRecords().add(i3);
+        kidE.getImmunizationRecords().add(i4);
 
-        Eliya.getEvents().add(e1);
-        Eliya.getEvents().add(e12);
-        Ariel.getEvents().add(e2);
-        Tamar.getEvents().add(e3);
-        Daniel.getEvents().add(e4);
-        Ilay.getEvents().add(e5);
+        kidA.getEvents().add(e1);
+        kidA.getEvents().add(e12);
+        kidB.getEvents().add(e2);
+        kidC.getEvents().add(e3);
+        kidD.getEvents().add(e4);
+        kidE.getEvents().add(e5);
 
-        parent.addNewKid(Eliya);
-        parent.addNewKid(Ariel);
-        parent.addNewKid(Tamar);
-        parent.addNewKid(Daniel);
-        parent.addNewKid(Ilay);
+        parent.addNewKid(kidA);
+        parent.addNewKid(kidB);
+        parent.addNewKid(kidC);
+        parent.addNewKid(kidD);
+        parent.addNewKid(kidE);
         parent.getKids().sort(Comparator.comparingInt(Kid::getAge).reversed());
 
 
